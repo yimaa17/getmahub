@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mi Portafolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Encabezado y Navegación -->
+  <header class="site-header" id="inicio" aria-label="Encabezado">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="logo" aria-label="Logo">🧭</span>
+        <h1>Mi Portafolio</h1>
+      </div>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#sobre">Sobre mí</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Sección de Presentación -->
+  <section class="hero container" id="inicio-hero" aria-label="Presentación">
+    <h2>Bienvenido a mi portafolio</h2>
+    <p>Ingeniero/a en desarrollo web. Aquí encontrarás mis proyectos y formas de contactarme.</p>
+    <div class="cta-row" aria-label="Llamadas a la acción">
+      <a class="btn" href="#proyectos">Ver proyectos</a>
+      <a class="btn btn-secondary" href="#contacto">Contacto</a>
+    </div>
+  </section>
+
+  <!-- Proyectos (cargados dinámicamente) -->
+  <main class="container" id="proyectos" aria-label="Proyectos">
+    <h2>Mis proyectos</h2>
+    <p class="lead">Proyectos desarrollados con HTML, CSS y JS.</p>
+    <div id="proyectos-grid" class="grid" aria-label="Tarjetas de proyectos"></div>
+  </main>
+
+  <!-- Sobre mí -->
+  <section class="container" id="sobre" aria-label="Sobre mí">
+    <h2>Sobre mí</h2>
+    <p>Soy ingeniero en desarrollo web. Me enfoco en crear interfaces limpias y funcionales.</p>
+    <ul>
+      <li>Lenguajes: HTML, CSS, JavaScript</li>
+      <li>Herramientas: Git, GitHub</li>
+      <li>Intereses: rendimiento y accesibilidad</li>
+    </ul>
+  </section>
+
+  <!-- Contacto -->
+  <section class="container" id="contacto" aria-label="Contacto">
+    <h2>Contacto</h2>
+    <p>¿Quieres trabajar conmigo? Envíame un mensaje.</p>
+    <form id="contactForm" action="#" method="post" novalidate>
+      <div class="form-row">
+        <input type="text" name="nombre" placeholder="Nombre" required />
+        <input type="email" name="email" placeholder="Email" required />
+      </div>
+      <textarea name="mensaje" placeholder="Mensaje" required></textarea>
+      <button type="submit" class="btn" style="background:#1e3a8a; color:white;">Enviar</button>
+    </form>
+  </section>
+
+  <footer class="site-footer container" aria-label="Pie de página">
+    <p>&copy; 2026 Mi Portafolio</p>
+  </footer>
+</body>
+</html>
